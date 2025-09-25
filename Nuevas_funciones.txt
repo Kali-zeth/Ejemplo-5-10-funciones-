@@ -1,0 +1,22 @@
+
+Nuevas Funcionalidades:
+
+1. /cambiar-color/\:color: Cambia el color de fondo de la página. Solo necesitas pasar el nombre del color en la URL.
+
+2. /cambiar-texto/\:color: Cambia el color del texto en la página. También se pasa un color en la URL.
+
+3. /color-aleatorio: Te da un color aleatorio cada vez que lo usas, en formato hexadecimal.
+
+4. /cambiar-tema/\:tema: Cambia entre un tema claro u oscuro en la página (aunque este cambio no está completamente implementado aún).
+
+5. /cita-aleatoria: Te muestra una cita aleatoria de un conjunto predefinido.
+
+6. /contador: Lleva un contador de cuántas veces se ha visitado la página. Se actualiza con cada visita.
+
+7. /hora-actual: Te dice la hora actual del servidor.
+
+8. /cambiar-fuente/\:fuente: Cambia la fuente del texto en la página.
+
+9. /info-navegador: Muestra información sobre el navegador que estás utilizando (como el nombre y la versión).
+
+10. /numero-aleatorio/\:min/\:max: Genera un número aleatorio entre los valores mínimo y máximo que pongas en la URL.
